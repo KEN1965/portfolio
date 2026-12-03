@@ -208,7 +208,7 @@
         flex: none;
         white-space: nowrap;
         will-change: transform;
-        animation: news-ticker-scroll 56s linear infinite;
+        animation: news-ticker-scroll 84s linear infinite;
       }
       .news-ticker:hover .news-ticker-track,
       .news-ticker:active .news-ticker-track,
@@ -276,6 +276,44 @@
         }
         .news-ticker-text { font-size: 14px; padding-right: 5em; }
         .news-ticker-cta { padding-left: 8px; padding-right: 14px; font-size: 11px; letter-spacing: 0.04em; gap: 4px; }
+      }
+
+      /* ---------- Hiroshima Digital Lab intro ---------- */
+      .lab-intro {
+        margin: 36px 0 0;
+        background: var(--bg-soft);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 26px 28px 28px;
+        box-shadow: var(--shadow);
+      }
+      .lab-intro-label {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        color: var(--accent);
+        margin: 0 0 8px;
+      }
+      .lab-intro h2 {
+        font-family: "Shippori Mincho B1", "Hiragino Mincho ProN", serif;
+        font-weight: 800;
+        font-size: clamp(24px, 5.6vw, 30px);
+        line-height: 1.4;
+        margin: 0 0 10px;
+        color: var(--ink);
+      }
+      .lab-intro-text {
+        margin: 0 0 20px;
+        color: var(--ink-soft);
+        font-size: 15.5px;
+        line-height: 1.85;
+        max-width: 44em;
+      }
+      .lab-intro .btn { padding: 12px 22px; font-size: 15px; }
+      @media (max-width: 560px) {
+        .lab-intro { margin-top: 28px; padding: 22px 20px 24px; }
+        .lab-intro-text { font-size: 15px; }
       }
 
       /* ---------- Sections ---------- */
@@ -2405,7 +2443,6 @@
         <p class="hero-creator">DIGITAL EXPERIENCE CREATOR</p>
         <h1>地方でも、<br />デジタルで<span class="accent">楽しもう</span>。</h1>
         <p class="hero-tagline">デジタルで、おもしろい体験をつくる。</p>
-        <p class="hero-group">主催グループ『<a href="https://peatix.com/us/group/16609670" target="_blank" rel="noopener">広島デジタルラボ！</a>』</p>
         <p class="hero-role"><span class="name">KEN</span> ／ デジタル楽しさ伝道師</p>
         <p class="hero-lead">
           3Dスキャン・AR・3DGS（3D Gaussian Splatting）を使って、アートや場所を3Dで残す活動をしています。
@@ -2423,49 +2460,17 @@
     </header>
 
     <!-- ============ お知らせテロップ ============ -->
-    <a class="news-ticker" href="https://peatix.com/event/5273079" target="_blank" rel="noopener" aria-label="お知らせ：第4回 AI体験会、12月5日（土）、申込受付中 — Peatixの申込ページを開きます">
+    <a class="news-ticker" href="https://peatix.com/us/group/16609670" target="_blank" rel="noopener" aria-label="お知らせ：第4回 AI体験会 12月5日（土）、デジタルおしゃべり会 12月19日（土）、iPhoneアプリ制作体験会 12月26日（土）、申込受付中 — 広島デジタルラボ！のPeatixグループページを開きます">
       <span class="news-ticker-label">NEWS</span>
       <span class="news-ticker-viewport" aria-hidden="true">
         <span class="news-ticker-track">
           <span class="news-ticker-half">
-            <span class="news-ticker-text"><span class="nt-short">第4回 AI体験会 ｜ 12月5日（土）｜ 申込受付中</span><span class="nt-long">第4回 AI体験会 ｜ 12月5日（土）14:00–16:00 ｜ くれ協働センター ｜ 申込受付中</span></span>
-            <span class="news-ticker-text"><span class="nt-short">第4回 AI体験会 ｜ 12月5日（土）｜ 申込受付中</span><span class="nt-long">第4回 AI体験会 ｜ 12月5日（土）14:00–16:00 ｜ くれ協働センター ｜ 申込受付中</span></span>
+            <span class="news-ticker-text"><span class="nt-short">AI体験会 12/5 ｜ デジタルおしゃべり会 12/19 ｜ iPhoneアプリ制作体験会 12/26 ｜ 申込受付中</span><span class="nt-long">第4回 AI体験会 12月5日（土）｜ デジタルおしゃべり会 12月19日（土）｜ iPhoneアプリ制作体験会 12月26日（土）｜ 申込受付中</span></span>
+            <span class="news-ticker-text"><span class="nt-short">AI体験会 12/5 ｜ デジタルおしゃべり会 12/19 ｜ iPhoneアプリ制作体験会 12/26 ｜ 申込受付中</span><span class="nt-long">第4回 AI体験会 12月5日（土）｜ デジタルおしゃべり会 12月19日（土）｜ iPhoneアプリ制作体験会 12月26日（土）｜ 申込受付中</span></span>
           </span>
           <span class="news-ticker-half">
-            <span class="news-ticker-text"><span class="nt-short">第4回 AI体験会 ｜ 12月5日（土）｜ 申込受付中</span><span class="nt-long">第4回 AI体験会 ｜ 12月5日（土）14:00–16:00 ｜ くれ協働センター ｜ 申込受付中</span></span>
-            <span class="news-ticker-text"><span class="nt-short">第4回 AI体験会 ｜ 12月5日（土）｜ 申込受付中</span><span class="nt-long">第4回 AI体験会 ｜ 12月5日（土）14:00–16:00 ｜ くれ協働センター ｜ 申込受付中</span></span>
-          </span>
-        </span>
-      </span>
-      <span class="news-ticker-cta" aria-hidden="true">Peatixで申込<span class="nt-arrow">→</span></span>
-    </a>
-    <a class="news-ticker" href="https://peatix.com/event/5282739" target="_blank" rel="noopener" aria-label="お知らせ：デジタルおしゃべり会、12月19日（土）、申込受付中 — Peatixの申込ページを開きます">
-      <span class="news-ticker-label">NEWS</span>
-      <span class="news-ticker-viewport" aria-hidden="true">
-        <span class="news-ticker-track">
-          <span class="news-ticker-half">
-            <span class="news-ticker-text"><span class="nt-short">デジタルおしゃべり会 ｜ 12月19日（土）｜ 申込受付中</span><span class="nt-long">デジタルおしゃべり会 ｜ 12月19日（土）14:00–16:00 ｜ 大須賀集会所 ｜ 申込受付中</span></span>
-            <span class="news-ticker-text"><span class="nt-short">デジタルおしゃべり会 ｜ 12月19日（土）｜ 申込受付中</span><span class="nt-long">デジタルおしゃべり会 ｜ 12月19日（土）14:00–16:00 ｜ 大須賀集会所 ｜ 申込受付中</span></span>
-          </span>
-          <span class="news-ticker-half">
-            <span class="news-ticker-text"><span class="nt-short">デジタルおしゃべり会 ｜ 12月19日（土）｜ 申込受付中</span><span class="nt-long">デジタルおしゃべり会 ｜ 12月19日（土）14:00–16:00 ｜ 大須賀集会所 ｜ 申込受付中</span></span>
-            <span class="news-ticker-text"><span class="nt-short">デジタルおしゃべり会 ｜ 12月19日（土）｜ 申込受付中</span><span class="nt-long">デジタルおしゃべり会 ｜ 12月19日（土）14:00–16:00 ｜ 大須賀集会所 ｜ 申込受付中</span></span>
-          </span>
-        </span>
-      </span>
-      <span class="news-ticker-cta" aria-hidden="true">Peatixで申込<span class="nt-arrow">→</span></span>
-    </a>
-    <a class="news-ticker" href="https://peatix.com/event/5274986" target="_blank" rel="noopener" aria-label="お知らせ：iPhoneアプリ制作体験会、12月26日（土）、申込受付中 — Peatixの申込ページを開きます">
-      <span class="news-ticker-label">NEWS</span>
-      <span class="news-ticker-viewport" aria-hidden="true">
-        <span class="news-ticker-track">
-          <span class="news-ticker-half">
-            <span class="news-ticker-text"><span class="nt-short">iPhoneアプリ制作体験会 ｜ 12月26日（土）｜ 申込受付中</span><span class="nt-long">iPhoneアプリ制作体験会 ｜ 12月26日（土）13:30–16:30 ｜ くれ協働センター ｜ 申込受付中</span></span>
-            <span class="news-ticker-text"><span class="nt-short">iPhoneアプリ制作体験会 ｜ 12月26日（土）｜ 申込受付中</span><span class="nt-long">iPhoneアプリ制作体験会 ｜ 12月26日（土）13:30–16:30 ｜ くれ協働センター ｜ 申込受付中</span></span>
-          </span>
-          <span class="news-ticker-half">
-            <span class="news-ticker-text"><span class="nt-short">iPhoneアプリ制作体験会 ｜ 12月26日（土）｜ 申込受付中</span><span class="nt-long">iPhoneアプリ制作体験会 ｜ 12月26日（土）13:30–16:30 ｜ くれ協働センター ｜ 申込受付中</span></span>
-            <span class="news-ticker-text"><span class="nt-short">iPhoneアプリ制作体験会 ｜ 12月26日（土）｜ 申込受付中</span><span class="nt-long">iPhoneアプリ制作体験会 ｜ 12月26日（土）13:30–16:30 ｜ くれ協働センター ｜ 申込受付中</span></span>
+            <span class="news-ticker-text"><span class="nt-short">AI体験会 12/5 ｜ デジタルおしゃべり会 12/19 ｜ iPhoneアプリ制作体験会 12/26 ｜ 申込受付中</span><span class="nt-long">第4回 AI体験会 12月5日（土）｜ デジタルおしゃべり会 12月19日（土）｜ iPhoneアプリ制作体験会 12月26日（土）｜ 申込受付中</span></span>
+            <span class="news-ticker-text"><span class="nt-short">AI体験会 12/5 ｜ デジタルおしゃべり会 12/19 ｜ iPhoneアプリ制作体験会 12/26 ｜ 申込受付中</span><span class="nt-long">第4回 AI体験会 12月5日（土）｜ デジタルおしゃべり会 12月19日（土）｜ iPhoneアプリ制作体験会 12月26日（土）｜ 申込受付中</span></span>
           </span>
         </span>
       </span>
@@ -2473,6 +2478,14 @@
     </a>
 
     <main class="wrap">
+      <!-- ============ 広島デジタルラボ！ 紹介 ============ -->
+      <section class="lab-intro" aria-labelledby="lab-intro-title">
+        <p class="lab-intro-label">HIROSHIMA DIGITAL LAB</p>
+        <h2 id="lab-intro-title">広島デジタルラボ！</h2>
+        <p class="lab-intro-text">広島・呉を拠点に、デジタルの楽しさを伝える体験会やワークショップを開いています。AI体験会、デジタルおしゃべり会、iPhoneアプリ制作体験会などを開催中です。主催は、デジタルクリエイターのKEN（デジタル楽しさ伝道師）です。</p>
+        <a class="btn btn-primary" href="https://peatix.com/us/group/16609670" target="_blank" rel="noopener">Peatixでフォローする</a>
+      </section>
+
       <!-- ============ できること ============ -->
       <section id="services">
         <div class="sec-head reveal">
